@@ -13,3 +13,30 @@ Config.json example:
 	"db":"database"
 }
 `
+
+with the installer it will ask you to create tables in your database.
+
+
+users table:
+`
+CREATE TABLE `users` (
+					`id` int(11) NOT NULL,
+					`username` text NOT NULL,
+					`email` text NOT NULL,
+					`password` text NOT NULL,
+					`user_type` text NOT NULL,
+					`profile_picture` text NOT NULL
+				  ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+`
+posts table:
+`
+CREATE TABLE `posts` (
+		`id` int(11) NOT NULL,
+		`author` text NOT NULL,
+		`posttimestamp` datetime NOT NULL,
+		`type` text NOT NULL,
+		`title` text NOT NULL,
+		`description` text NOT NULL
+	  ) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+`
+the two tables required for sugar image board.
