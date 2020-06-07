@@ -2,36 +2,36 @@ Use these if you managed to break these files.
 
 **style.json**
 
-`{ `
+`{ 
 
-    `"name":"SIB(Sugar Image Board)",`
+    "name":"SIB(Sugar Image Board)",
 
-    `"copyright":"BLUETHEFOX 2018-2020",`
+    "copyright":"BLUETHEFOX 2018-2020",
 
-    `"defaultprofilepicture":"img/dpfp.png",`
+    "defaultprofilepicture":"img/dpfp.png",
 
-    `"logo":"img/SIB.png",`
+    "logo":"img/SIB.png",
 
-    `"backgroundcolour":"255,255,255,1",`
+    "backgroundcolour":"255,255,255,1",
 
-    `"navbarcolour":"248, 249, 250, 1",`
+    "navbarcolour":"248, 249, 250, 1",
 
-    `"navbarfontcolour":"030,030,030,1",`
+    "navbarfontcolour":"030,030,030,1",
 
-    `"bodyfontcolour":"255,255,255,1",`
+    "bodyfontcolour":"255,255,255,1",
 
-    `"bodycolour":"255,255,255,1",`
+    "bodycolour":"255,255,255,1",
 
-    `"allowuploading":true,`
+    "allowuploading":true,
 
-    `"showlimit": 10,`
+    "showlimit": 10,
 
-    `"userlimit":0,`
+    "userlimit":0,
 
-    `"nsfw": false,`
+    "nsfw": false,
 
-    `"skipsearchscreen": false,`
+    "skipsearchscreen": false,
 
-    `"background": "img/background.png"`
+    "background": "img/background.png"
 
-    `}`
+    }`
