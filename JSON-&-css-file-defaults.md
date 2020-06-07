@@ -2,7 +2,7 @@ Use these if you managed to break these files.
 
 **style.json**
 
-`{ 
+`{ `
 
     "name":"SIB(Sugar Image Board)",
 
@@ -34,4 +34,19 @@ Use these if you managed to break these files.
 
     "background": "img/background.png"
 
-    }`
+    }
+
+
+
+
+**config.json (CORE FILE YOU SHOULDNT BE EDITING IT)**
+
+
+`{
+   "copyright":"COPYRIGHT",
+   "dbusername":"USERNAME FOR DATABASE",
+   "dbpassword":"PASSWORD FOR DATABASE",
+   "dbhost":"HOST",
+   "db":"DATABASE"
+}`
+
