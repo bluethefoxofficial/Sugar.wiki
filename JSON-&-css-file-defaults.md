@@ -42,16 +42,16 @@ Use these if you managed to break these files.
 **config.json (CORE FILE YOU SHOULDNT BE EDITING IT)**
 
 
-`{
-   "copyright":"COPYRIGHT",
+`{`
+   `"copyright":"COPYRIGHT",`
 
-   "dbusername":"USERNAME FOR DATABASE",
+   `"dbusername":"USERNAME FOR DATABASE",`
 
-   "dbpassword":"PASSWORD FOR DATABASE",
+   `"dbpassword":"PASSWORD FOR DATABASE",`
 
-   "dbhost":"HOST",
+   `"dbhost":"HOST",`
 
-   "db":"DATABASE"
+   `"db":"DATABASE"`
 
-}`
+`}`
 
