@@ -1,1 +1,1 @@
-To enable NSFW restricted access goto style.json in **/config ** and set NSFW to true
+To enable NSFW restricted access goto _**style.json**_ in **/config** and set NSFW to true to enable the are you over 18 screen.
