@@ -55,3 +55,8 @@ Use these if you managed to break these files.
 
 `}`
 
+
+
+**<HOME>/style.css(external link)**
+
+[external link](https://www.csoftware.cf/sugar_demo/style.css)
