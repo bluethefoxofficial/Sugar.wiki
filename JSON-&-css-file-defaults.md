@@ -44,9 +44,14 @@ Use these if you managed to break these files.
 
 `{
    "copyright":"COPYRIGHT",
+
    "dbusername":"USERNAME FOR DATABASE",
+
    "dbpassword":"PASSWORD FOR DATABASE",
+
    "dbhost":"HOST",
+
    "db":"DATABASE"
+
 }`
 
