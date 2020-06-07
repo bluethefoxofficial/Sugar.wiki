@@ -1,2 +1,4 @@
-DISCLAIMER: the SIB image board is not a NSFW image board when plugins are available you can get one for NSFW content but i wont make it.
-Sugar is fun and easy to use on the main stream is not like other image boards is unique.
+# SIB
+
+
+SIB(Sugar Image Board) is a image board designed with every device in mind and a simple config installer and interface without much bloat.
