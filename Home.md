@@ -1,2 +1,3 @@
-Welcome to the Sugar image board wiki!
-Need help then this is the section for you.
+# SIB (Sugar Image Board) Wiki.
+
+This is made to help users understand SIB in a easy to understand manner but note if your experiencing a issue go to issues and write up a issue.
