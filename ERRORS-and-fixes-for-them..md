@@ -12,7 +12,7 @@ The fix to this error is to go into your posts table and add both `repost` and `
 `repost` needs to be a `INT` for 1 or 0
 and `repostauthor` needs to be `TEXT`.
 
-#GENERIC ERRORS.
+# GENERIC ERRORS.
 
 ## session start errors
 ### errors
